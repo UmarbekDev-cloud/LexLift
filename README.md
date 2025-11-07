@@ -1,2 +1,2 @@
 # LexLift
-English learning app startup
+LexLift — English learning mobile app designed for Uzbek learners.
